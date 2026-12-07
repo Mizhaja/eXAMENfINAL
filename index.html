@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>EcoMovil Urbano | Movilidad Sostenible e Inclusiva</title>
+  <link rel="stylesheet" href="styles.css">
+  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- =========================================================
+       BARRA DE NAVEGACIÓN STICKY
+       ========================================================= -->
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="#inicio" class="brand">
+        <span class="brand-badge">🌿</span>
+        <strong>EcoMovil</strong><span>Urbano</span>
+      </a>
+      <nav class="nav-links">
+        <a href="#estado-red">Estado en Vivo</a>
+        <a href="#perfiles">3 Experiencias</a>
+        <a href="#demo-interactiva" class="btn-nav-cta">Probar Demo</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- =========================================================
+       1. HERO SECTION (PRESENTACIÓN PRINCIPAL)
+       ========================================================= -->
+  <section id="inicio" class="hero">
+    <div class="container hero-grid">
+      <div class="hero-text">
+        <span class="pill-tag">PLATAFORMA INTEGRADA DE MOVILIDAD SOSTENIBLE</span>
+        <h1>Toda la red de transporte urbano en un solo lugar, diseñada para cada persona.</h1>
+        <p class="hero-desc">
+          Olvídate de revisar cinco portales distintos o ir al paradero por gusto. Unificamos horarios, tarifas, ciclovías, bicicletas públicas y alertas en tiempo real con interfaces adaptadas a tu ritmo de vida.
+        </p>
+        <div class="hero-buttons">
+          <a href="#demo-interactiva" class="btn-primary-lg">Probar Simulador Interactivo ↓</a>
+          <a href="#estado-red" class="btn-outline-lg">Ver Estado del Transporte Hoy</a>
+        </div>
+        <div class="hero-trust">
+          <span>✓ Feedback en tiempo real</span>
+          <span>✓ Visibilidad bajo luz solar</span>
+          <span>✓ Control por voz manos libres</span>
+        </div>
+      </div>
+
+      <!-- Tarjeta visual de resumen rápido en el Hero -->
+      <div class="hero-card">
+        <div class="hero-card-header">
+          <span class="live-indicator"><i class="pulse"></i> EN VIVO AHORA</span>
+          <small id="reloj-vivo">Actualizado hoy</small>
+        </div>
+        <h3>Monitor Multimodal</h3>
+        <div class="mini-status-list">
+          <div class="mini-item">
+            <div>
+              <strong>🚌 Metropolitano y Corredor Azul</strong>
+              <span>Frecuencia cada 4 min • Sin incidentes</span>
+            </div>
+            <span class="tag-status st-green">NORMAL</span>
+          </div>
+          <div class="mini-item">
+            <div>
+              <strong>🚲 Estaciones Bicicletas Públicas</strong>
+              <span>2 unidades disponibles en Estación #14</span>
+            </div>
+            <span class="tag-status st-orange">POCAS</span>
+          </div>
+          <div class="mini-item">
+            <div>
+              <strong>🚫 Corredor Rojo (Tramo Este)</strong>
+              <span>Desvío por obras • No acudir al paradero</span>
+            </div>
+            <span class="tag-status st-red">SUSPENDIDO</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       2. ESTADO MULTIMODAL UNIFICADO (EVITAR IR POR LAS PURAS)
+       ========================================================= -->
+  <section id="estado-red" class="section-block border-top">
+    <div class="container">
+      <div class="section-heading">
+        <span class="eyebrow">INFORMACIÓN CENTRALIZADA EN TIEMPO REAL</span>
+        <h2>Consulta antes de salir de casa o del trabajo</h2>
+        <p>Integramos transporte público, corredores peatonales, ciclovías y bicicletas públicas para evitar esperas innecesarias o viajes cancelados.</p>
+      </div>
+
+      <div class="network-grid">
+        <div class="net-card">
+          <div class="net-top">
+            <span class="net-icon bg-green">🚌</span>
+            <span class="tag-status st-green">OPERANDO</span>
+          </div>
+          <h3>Red Troncal y Corredores</h3>
+          <p>Próxima unidad en <strong>3 min</strong>. Tarifa integrada: <strong>S/ 3.20</strong>.</p>
+          <div class="net-footer">Paradero despejado • Alta disponibilidad</div>
+        </div>
+
+        <div class="net-card">
+          <div class="net-top">
+            <span class="net-icon bg-green">🚴</span>
+            <span class="tag-status st-green">DESPEJADA</span>
+          </div>
+          <h3>Ciclovías y Corredor Peatonal</h3>
+          <p>Ruta Av. Arequipa – Centro Histórico fluida y con iluminación activa.</p>
+          <div class="net-footer">100% operativa • Tránsito seguro</div>
+        </div>
+
+        <div class="net-card">
+          <div class="net-top">
+            <span class="net-icon bg-orange">🚲</span>
+            <span class="tag-status st-orange">DEMANDA ALTA</span>
+          </div>
+          <h3>Bicicletas Públicas (Est. #14)</h3>
+          <p>Quedan <strong>2 bicicletas</strong> activas y 8 anclajes libres para devolución.</p>
+          <div class="net-footer">Se recomienda reservar antes de caminar</div>
+        </div>
+
+        <div class="net-card">
+          <div class="net-top">
+            <span class="net-icon bg-red">⚠️</span>
+            <span class="tag-status st-red">INCIDENCIA</span>
+          </div>
+          <h3>Corredor Rojo - Tramo Este</h3>
+          <p><strong>Servicio suspendido temporalmente</strong> por mantenimiento vial.</p>
+          <div class="net-footer">Ruta alterna activa: Corredor Azul</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       3. LOS 3 SEGMENTOS DE USUARIOS (EXPLICACIÓN PARA DEMO)
+       ========================================================= -->
+  <section id="perfiles" class="section-block border-top">
+    <div class="container">
+      <div class="section-heading">
+        <span class="eyebrow">DISEÑO CENTRADO EN LAS PERSONAS</span>
+        <h2>Una plataforma, tres formas de interactuar</h2>
+        <p>Adaptamos la interfaz según el contexto real de cada ciudadano para eliminar barreras físicas, visuales y tecnológicas.</p>
+      </div>
+
+      <div class="personas-grid">
+        <article class="persona-card">
+          <span class="persona-num">01</span>
+          <h3>Ciudadano Cotidiano</h3>
+          <p class="persona-problem"><strong>El reto:</strong> Sale apurado del trabajo y el brillo del sol dificulta leer pantallas con botones pequeños.</p>
+          <p class="persona-sol"><strong>Nuestra solución:</strong> Modo de alto contraste blanco/negro, tipografía legible bajo sol directo y botones grandes de ruta rápida en 1 toque.</p>
+          <a href="#demo-interactiva" class="persona-link" onclick="cambiarModoDemo('modo-cotidiano')">Probar esta vista ➜</a>
+        </article>
+
+        <article class="persona-card">
+          <span class="persona-num">02</span>
+          <h3>Ciudadano Ocupado</h3>
+          <p class="persona-problem"><strong>El reto:</strong> Lleva bolsas, paquetes o cargas en ambas manos y no puede escribir ni tocar menús.</p>
+          <p class="persona-sol"><strong>Nuestra solución:</strong> Asistente de voz manos libres que escucha consultas naturales y responde en voz alta sobre incidencias y buses.</p>
+          <a href="#demo-interactiva" class="persona-link" onclick="cambiarModoDemo('modo-ocupado')">Probar modo voz ➜</a>
+        </article>
+
+        <article class="persona-card">
+          <span class="persona-num">03</span>
+          <h3>Adulto Mayor</h3>
+          <p class="persona-problem"><strong>El reto:</strong> Desconfía de formularios extensos y términos técnicos confusos al planificar su viaje.</p>
+          <p class="persona-sol"><strong>Nuestra solución:</strong> Guía paso a paso con lenguaje cercano, cero formularios y alertas claras tipo semáforo antes de salir.</p>
+          <a href="#demo-interactiva" class="persona-link" onclick="cambiarModoDemo('modo-mayor')">Probar modo guiado ➜</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       4. SIMULADOR INTERACTIVO EN VIVO (LAS 3 INTERFACES)
+       ========================================================= -->
+  <section id="demo-interactiva" class="section-block border-top demo-zone">
+    <div class="container">
+      <div class="section-heading">
+        <span class="eyebrow">DEMOSTRACIÓN INTERACTIVA EN VIVO</span>
+        <h2>Prueba la plataforma según tu perfil</h2>
+        <p>Selecciona un perfil de usuario para interactuar con su interfaz diseñada a medida:</p>
+      </div>
+
+      <!-- SELECTOR DE PESTAÑAS -->
+      <div class="demo-tabs" role="tablist">
+        <button class="demo-tab active" data-target="modo-cotidiano">☀️ 1. Cotidiano (Alto Contraste)</button>
+        <button class="demo-tab" data-target="modo-ocupado">🎙️ 2. Ocupado (Asistente de Voz)</button>
+        <button class="demo-tab" data-target="modo-mayor">🤝 3. Adulto Mayor (Paso a Paso)</button>
+      </div>
+
+      <!-- MARCO DEL SIMULADOR -->
+      <div class="demo-frame">
+        <!-- Barra de estado en vivo dentro de la app -->
+        <div class="app-live-bar">
+          <span class="pulse"></span>
+          <span id="app-ticker-msg">FEEDBACK EN TIEMPO REAL: Corredor Azul pasando cada 4 min • Ciclovía Av. Arequipa libre.</span>
+        </div>
+
+        <!-- -----------------------------------------------------
+             VISTA A: CIUDADANO COTIDIANO
+             ----------------------------------------------------- -->
+        <div id="modo-cotidiano" class="demo-panel active">
+          <div class="panel-top-row">
+            <div>
+              <h3>Salida Rápida del Trabajo</h3>
+              <p>Botones extra grandes y contraste máximo para uso en exteriores bajo el sol.</p>
+            </div>
+            <button id="btn-contraste-sol" class="btn-thick-outline">☀️ Contraste Solar: ON</button>
+          </div>
+
+          <div class="big-actions-grid">
+            <button class="giant-route-btn" onclick="mostrarRutaCotidiano('Casa (Miraflores)', 'Metropolitano + Ciclovía', '24 min', 'green')">
+              <span class="tag-mini">1 TOQUE • RUTA ÓPTIMA</span>
+              <strong>🏠 Ir a Casa</strong>
+              <span>24 min • Sin demoras en estación</span>
+            </button>
+            <button class="giant-route-btn" onclick="mostrarRutaCotidiano('Estación Central', 'Corredor Azul', '16 min', 'green')">
+              <span class="tag-mini">1 TOQUE • RUTA ALTERNA</span>
+              <strong>🚉 Estación Central</strong>
+              <span>16 min • Unidad llegando en 3 min</span>
+            </button>
+            <button class="giant-route-btn" onclick="mostrarRutaCotidiano('Av. Javier Prado Este', 'Corredor Rojo', 'Cancelado', 'red')">
+              <span class="tag-mini">VERIFICAR ANTES DE IR</span>
+              <strong>⚠️ Tramo Este (Corredor Rojo)</strong>
+              <span>Ver alerta de suspensión en vivo</span>
+            </button>
+          </div>
+
+          <div id="resultado-cotidiano" class="live-result-box hidden">
+            <div class="res-head">
+              <strong id="res-cot-titulo">Detalle de ruta</strong>
+              <span class="tag-status st-green" id="res-cot-badge">EN VIVO</span>
+            </div>
+            <p id="res-cot-texto"></p>
+          </div>
+        </div>
+
+        <!-- -----------------------------------------------------
+             VISTA B: CIUDADANO OCUPADO (CHAT DE VOZ)
+             ----------------------------------------------------- -->
+        <div id="modo-ocupado" class="demo-panel">
+          <div class="voice-center">
+            <h3>Asistente Manos Libres</h3>
+            <p>Ideal cuando llevas compras o paquetes. Presiona el botón grande o usa un comando de prueba.</p>
+
+            <button id="btn-microfono" class="mic-circle-btn">
+              <span class="mic-symbol">🎙️</span>
+              <span id="mic-estado-texto">TOCAR Y HABLAR</span>
+            </button>
+
+            <div class="voice-dialogue">
+              <div class="dialogue-item">
+                <small>Tu consulta de voz:</small>
+                <p id="texto-usuario-voz">"¿Hay algún problema con el Corredor Rojo hoy?"</p>
+              </div>
+              <div class="dialogue-item assistant-box">
+                <small>Respuesta hablada del sistema 🔊:</small>
+                <p id="texto-respuesta-voz">Aviso importante: El Corredor Rojo tiene el tramo Este suspendido por obras. Te sugiero tomar el Corredor Azul a dos cuadras, que pasa en 4 minutos.</p>
+              </div>
+            </div>
+
+            <div class="quick-voice-cmds">
+              <span>Probar comandos de voz sin micrófono:</span>
+              <div class="cmd-row">
+                <button class="btn-cmd" onclick="ejecutarComandoVoz('¿Cómo está la ciclovía hoy?')">🗣️ "¿Cómo está la ciclovía?"</button>
+                <button class="btn-cmd" onclick="ejecutarComandoVoz('¿Quedan bicicletas en la estación?')">🗣️ "¿Quedan bicicletas?"</button>
+                <button class="btn-cmd" onclick="ejecutarComandoVoz('¿Está pasando el Metropolitano?')">🗣️ "¿Está pasando el bus?"</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- -----------------------------------------------------
+             VISTA C: ADULTO MAYOR (SIMPLE Y CONFIABLE)
+             ----------------------------------------------------- -->
+        <div id="modo-mayor" class="demo-panel">
+          <div class="senior-box">
+            <span class="step-pill" id="mayor-paso-label">Paso 1 de 2 • Sin formularios</span>
+            <h3>¿A dónde desea ir hoy?</h3>
+            <p class="senior-sub">Toque una opción. Le confirmaremos si el autobús está pasando antes de que salga.</p>
+
+            <div id="mayor-paso-1" class="senior-cards">
+              <button class="senior-btn-card" onclick="elegirDestinoMayor('Hospital / Centro Médico', 'Autobús Línea 301', 'S/ 2.50', 'green')">
+                <span class="s-emoji">🏥</span>
+                <div>
+                  <strong>Ir al Hospital o Clínica</strong>
+                  <span>Autobús directo con asiento preferencial</span>
+                </div>
+                <span class="s-go">Elegir ➜</span>
+              </button>
+
+              <button class="senior-btn-card" onclick="elegirDestinoMayor('Mercado Central', 'Autobús Línea 204', 'S/ 2.00', 'orange')">
+                <span class="s-emoji">🛒</span>
+                <div>
+                  <strong>Ir al Mercado o Compras</strong>
+                  <span>Paradero cercano a 1 cuadra</span>
+                </div>
+                <span class="s-go">Elegir ➜</span>
+              </button>
+
+              <button class="senior-btn-card" onclick="elegirDestinoMayor('Parque / Visita Familiar', 'Bus Vecinal Verde', 'S/ 1.50', 'red')">
+                <span class="s-emoji">🌳</span>
+                <div>
+                  <strong>Ir al Parque o Visita</strong>
+                  <span>Ruta tranquila sin transbordos</span>
+                </div>
+                <span class="s-go">Elegir ➜</span>
+              </button>
+            </div>
+
+            <div id="mayor-paso-2" class="senior-confirm hidden">
+              <div id="mayor-semaforo-aviso" class="senior-banner"></div>
+              <div class="senior-info-box">
+                <h4 id="mayor-destino-titulo"></h4>
+                <p><strong>Autobús que debe tomar:</strong> <span id="mayor-bus"></span></p>
+                <p><strong>Costo del pasaje:</strong> <span id="mayor-tarifa"></span></p>
+                <p><strong>Indicaciones:</strong> Viaje directo, no necesita hacer cambios de bus ni llenar datos.</p>
+              </div>
+              <button class="btn-volver-mayor" onclick="reiniciarMayor()">⬅ Elegir otro destino</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       FOOTER
+       ========================================================= -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <div>
+        <strong>🌿 EcoMovil Urbano</strong>
+        <p>Plataforma de gestión de transporte y movilidad urbana sostenible, accesible y en tiempo real.</p>
+      </div>
+      <div class="palette-legend">
+        <span>Paleta Accesible:</span>
+        <i class="swatch white" title="60% Blanco Dominante"></i> 60% Blanco
+        <i class="swatch black" title="30% Negro y Verde"></i> 30% Negro/Verde
+        <i class="swatch alert" title="10% Estados en Vivo"></i> 10% Semáforo
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
